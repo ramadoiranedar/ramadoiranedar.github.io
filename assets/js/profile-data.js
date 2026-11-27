@@ -11,8 +11,8 @@ export const PROFILE_DATA = {
   timezone: "WIB (UTC+7)",
   status: "Senior Developer at Lintasarta",
   summary:
-    "Builds web platforms and the integrations behind them: **Angular and TypeScript** on the front, **Laravel and Go** services behind. " +
-    "Currently connects a hospital information system to **BPJS and SATUSEHAT**; before that, automated desktop management for **100,000+ agents**.",
+    "Builds web platforms, distributed backends, and healthcare integrations: **Go, Laravel, Angular, and TypeScript**. " +
+    "Currently architecting a **12+ microservice** next-gen **SIMRS** backend with **gRPC, API Gateway, caching, and message brokers**, and bridging **BPJS, E-Klaim, and SATUSEHAT**.",
   contact: {
     email: "ramadoiranedar@gmail.com",
     phone: "+62 822-6535-9419",
@@ -22,9 +22,9 @@ export const PROFILE_DATA = {
   },
   metrics: [
     { value: "6",     unit: "yrs", label: "Production experience, 2020 to now" },
-    { value: "100K+", unit: "",    label: "Agents under desktop management" },
-    { value: "2",     unit: "",    label: "National health APIs integrated: BPJS, SATUSEHAT" },
-    { value: "6+",    unit: "",    label: "Client projects delivered at Refactory.id" }
+    { value: "12+",   unit: "",    label: "Go microservices in SIMRS New Version" },
+    { value: "3",     unit: "",    label: "Health integrations: BPJS, E-Klaim, SATUSEHAT" },
+    { value: "100K+", unit: "",    label: "Agents under desktop management" }
   ],
   filters: [
     { id: "all",     label: "All" },
@@ -36,11 +36,12 @@ export const PROFILE_DATA = {
       years: "2024 — Now", role: "Senior Developer", company: "Lintasarta",
       tags: ["backend", "arch"],
       points: [
-        "Lead module development for a web-based **hospital information system**, from technical planning through **code review**.",
-        "Build the **Angular** (JavaScript / TypeScript) frontend and the **Laravel** (PHP) backend.",
-        "Write **Golang** services that integrate the platform with **BPJS** and **SATUSEHAT**."
+        "Lead module development for a web-based **hospital information system (SIMRS)** across **Angular** (TypeScript) and **Laravel** (PHP), from technical planning through **code review**.",
+        "Build **Golang** bridging services integrating the platform with **BPJS**, **E-Klaim**, and **SATUSEHAT**.",
+        "Architect and build the **SIMRS New Version** backend in **Go** with **12+ microservices** behind an **API Gateway**, exposing **gRPC** and **REST APIs**.",
+        "Design for **high-traffic** workloads with **Dockerization**, **caching**, **message brokers**, and **self-healing orchestration**."
       ],
-      stack: "Angular · TypeScript · Laravel · Go"
+      stack: "Go · gRPC · REST · API Gateway · Docker · Caching · Message Broker · Angular · Laravel"
     },
     {
       years: "2023 — 2024", role: "Developer", company: "Lintasarta",
@@ -75,28 +76,29 @@ export const PROFILE_DATA = {
   cases: [
     {
       id: "his",
-      title: "Hospital information system",
+      title: "SIMRS New Version & health bridging",
       kicker: "Lintasarta · 2023 — now",
-      problem: "Clinical and administrative workflows in one web app, with eligibility and national-record data coming from BPJS and SATUSEHAT.",
-      stack: "Angular · TypeScript · Laravel (PHP) · Go",
-      impact: [{ v: "2", l: "national APIs" }, { v: "1", l: "Go integration layer" }],
+      problem: "Hospital operations scaling from an Angular + Laravel platform into a high-traffic, 12+ microservice Go backend bridged to BPJS, E-Klaim, and SATUSEHAT.",
+      stack: "Go · gRPC · REST · API Gateway · Docker · Caching · Message Broker · Angular · Laravel",
+      impact: [{ v: "12+", l: "Go microservices" }, { v: "3", l: "health bridges" }],
       // verify: diagram and trade-offs are drafted from the stack on the CV.
       diagram:
-"  Browser\n" +
-"  Angular SPA (TypeScript)\n" +
+"  Clients / Angular SPA\n" +
 "        │  HTTPS / REST\n" +
 "        ▼\n" +
-"  Laravel API\n" +
-"  auth · domain logic · database\n" +
-"        │  internal API\n" +
-"        ▼\n" +
-"  Go integration service\n" +
-"        ├──────▶  BPJS\n" +
-"        └──────▶  SATUSEHAT",
+"  API Gateway\n" +
+"        │  gRPC · REST\n" +
+"   ┌────┴──────────────────────┐\n" +
+"   ▼                           ▼\n" +
+"  12+ Go Microservices      Health Bridging (Go)\n" +
+"  (SIMRS New Version)        ├──▶ BPJS\n" +
+"   │  Docker · Self-healing  ├──▶ E-Klaim\n" +
+"   ├──▶ Caching              └──▶ SATUSEHAT\n" +
+"   └──▶ Message Broker",
       tradeoffs: [
-        "**Integrations live in a separate Go service.** BPJS and SATUSEHAT contract changes stay out of the core app. Cost: one more deployable and an internal API to version.",
-        "**SPA and API are split.** Frontend and backend ship independently. Cost: validation rules exist on both sides; the server stays the source of truth.",
-        "**Senior owner reviews every module.** Slower merges, fewer regressions in clinical flows."
+        "**API Gateway with gRPC internally and REST at the edge.** External clients and the Angular frontend consume REST while 12+ Go microservices communicate over typed, low-latency gRPC. Cost: maintaining proto contracts across services.",
+        "**Caching and message broker for high-traffic orchestration.** Hot reads bypass primary databases and asynchronous domain events decouple service spikes. Cost: eventual consistency, retries, and idempotency.",
+        "**Dockerized self-healing & isolated national health bridges.** Orchestrated containers recover automatically under load, while dedicated Go adapters keep BPJS, E-Klaim, and SATUSEHAT contract changes out of core SIMRS services."
       ],
       links: []
     },
@@ -151,11 +153,11 @@ export const PROFILE_DATA = {
     }
   ],
   stack: [
-    { group: "Languages & runtimes",   items: ["JavaScript", "TypeScript", "Go", "PHP", "VBScript", "VB.NET", "Shell", "HTML", "CSS"], primary: ["JavaScript", "TypeScript"] },
+    { group: "Languages & runtimes",   items: ["Go", "JavaScript", "TypeScript", "PHP", "VBScript", "VB.NET", "Shell", "HTML", "CSS"], primary: ["Go", "JavaScript", "TypeScript"] },
     { group: "Frameworks & libraries", items: ["Angular", "React", "jQuery", "Laravel", "CodeIgniter", "Echo", "Gin"], primary: ["Angular"] },
-    { group: "APIs & architecture",    items: ["REST", "gRPC", "Microservices", "Agile"], primary: [] },
+    { group: "APIs & architecture",    items: ["REST", "gRPC", "API Gateway", "Microservices", "Message Broker", "Caching", "High-Traffic Orchestration", "Self-Healing", "Agile"], primary: ["gRPC", "Microservices"] },
     { group: "Data & storage",         items: ["PostgreSQL", "MySQL", "SQL Server", "Redis", "Elasticsearch"], primary: [] },
-    { group: "Tooling & platforms",    items: ["Git", "Docker", "Postman", "Swagger", "Linux", "macOS", "Windows"], primary: [] }
+    { group: "Tooling & platforms",    items: ["Git", "Docker", "Postman", "Swagger", "Linux", "macOS", "Windows"], primary: ["Docker"] }
   ],
   education: { years: "2017 — 2021", school: "Bina Insani University", degree: "Bachelor of Informatics Engineering", gpa: "GPA 3.41" },
   updated: "Nov 2026"
