@@ -1,30 +1,29 @@
 /* ==========================================================================
    All CV content lives here. Edit this object; the page renders from it.
-   Anything marked "verify" is written from the stack and scope on the CV and
-   should be corrected to match what you actually built.
    ========================================================================== */
 export const PROFILE_DATA = {
   name: "Raden Ario Damar",
   title: "Senior Software Engineer",
-  focus: "Web Platforms & Systems Integration",
-  location: "Yogyakarta, Indonesia",
-  timezone: "WIB (UTC+7)",
-  status: "Senior Developer at Lintasarta",
+  focus: "Web platforms, distributed Go backends, and national healthcare integrations.",
+  location: "Yogyakarta, Indonesia (UTC+7)",
+  status: "Senior Developer, Lintasarta",
   summary:
-    "Builds web platforms, distributed backends, and healthcare integrations: **Go, Laravel, Angular, and TypeScript**. " +
-    "Currently architecting a **12+ microservice** next-gen **SIMRS** backend with **gRPC, API Gateway, caching, and message brokers**, and bridging **BPJS, E-Klaim, and SATUSEHAT**.",
+    "Builds web platforms, distributed backends, and healthcare integrations with **Go, Laravel, Angular, and TypeScript**. " +
+    "Currently architecting a **12+ microservice SIMRS** backend behind an **API Gateway** with **gRPC, caching, message brokers, and high-traffic API orchestration**, " +
+    "bridging **BPJS, E-Klaim, and SATUSEHAT** for **23+ clinic and hospital clients across Indonesia**.",
   contact: {
     email: "ramadoiranedar@gmail.com",
     phone: "+62 822-6535-9419",
-    linkedin: "https://www.linkedin.com/in/h4h4h4",                                   // add a URL to show a LinkedIn button
+    linkedin: "https://www.linkedin.com/in/h4h4h4",
+    linkedinHandle: "linkedin.com/in/h4h4h4",
     site: "https://ramadoiranedar.github.io",
     resume: "CV_Raden_Ario_Damar_2026.pdf"
   },
-  metrics: [
-    { value: "6",     unit: "yrs", label: "Production experience, 2020 to now" },
-    { value: "12+",   unit: "",    label: "Go microservices in SIMRS New Version" },
-    { value: "3",     unit: "",    label: "Health integrations: BPJS, E-Klaim, SATUSEHAT" },
-    { value: "100K+", unit: "",    label: "Agents under desktop management" }
+  specs: [
+    { label: "Practice",     value: "2020 — Present · 6 years in production" },
+    { label: "Architecture", value: "12+ Go microservices · SIMRS New Version" },
+    { label: "Healthcare",   value: "23+ clinics & hospitals · BPJS, E-Klaim, SATUSEHAT" },
+    { label: "Fleet Scale",  value: "100,000+ managed desktop agents" }
   ],
   filters: [
     { id: "all",     label: "All" },
@@ -33,41 +32,49 @@ export const PROFILE_DATA = {
   ],
   experience: [
     {
-      years: "2024 — Now", role: "Senior Developer", company: "Lintasarta",
+      years: "2024 — Now",
+      role: "Senior Developer",
+      company: "Lintasarta",
       tags: ["backend", "arch"],
       points: [
-        "Lead module development for a web-based **hospital information system (SIMRS)** across **Angular** (TypeScript) and **Laravel** (PHP), from technical planning through **code review**.",
+        "Lead module development for a web-based **hospital information system (SIMRS)** serving **23+ clinic and hospital clients across Indonesia** across **Angular** (TypeScript) and **Laravel** (PHP), overseeing technical planning, **ticketing-system workflows**, **source code management**, **version control**, and **code review**.",
         "Build **Golang** bridging services integrating the platform with **BPJS**, **E-Klaim**, and **SATUSEHAT**.",
         "Architect and build the **SIMRS New Version** backend in **Go** with **12+ microservices** behind an **API Gateway**, exposing **gRPC** and **REST APIs**.",
-        "Design for **high-traffic** workloads with **Dockerization**, **caching**, **message brokers**, and **self-healing orchestration**."
+        "Design **high-traffic API orchestration** and resilient workloads with **Dockerization**, **caching**, **message brokers**, and **self-healing** recovery."
       ],
-      stack: "Go · gRPC · REST · API Gateway · Docker · Caching · Message Broker · Angular · Laravel"
+      stack: "Go · gRPC · REST · API Gateway · High-Traffic API Orchestration · Docker · Caching · Message Broker · Angular · Laravel"
     },
     {
-      years: "2023 — 2024", role: "Developer", company: "Lintasarta",
+      years: "2023 — 2024",
+      role: "Developer",
+      company: "Lintasarta",
       tags: ["backend"],
       points: [
         "Built the **Laravel** backend and **Angular** frontend of the hospital information system.",
-        "Shipped features in an **Agile** team."
+        "Shipped clinical and administrative features in an **Agile** team through structured **ticketing workflows**."
       ],
       stack: "Angular · Laravel · PHP"
     },
     {
-      years: "2022 — 2023", role: "Software Engineer", company: "PT. BixBox Teknologi Perkasa (Refactory.id)",
+      years: "2022 — 2023",
+      role: "Software Engineer",
+      company: "PT. BixBox Teknologi Perkasa (Refactory.id)",
       tags: ["backend"],
       points: [
-        "Worked on a **ticketing system** and collaborated across teams on client projects, using Agile.",
-        "Developed websites, **microservices** and **REST APIs** in **PHP, Golang and JavaScript**.",
-        "Clients included **Lionparcel, Biofarma, TitipAja, Kurirmoo, Hanoman and AINO**."
+        "Collaborated across teams on multi-client projects using **Agile** and **ticketing-system** workflows.",
+        "Developed websites, **microservices**, and **REST APIs** in **PHP, Golang, and JavaScript**.",
+        "Clients included **Lionparcel, Biofarma, TitipAja, Kurirmoo, Hanoman, and AINO**."
       ],
       stack: "PHP · Go · JavaScript · REST"
     },
     {
-      years: "2020 — 2022", role: "IT Staff", company: "PT. Aldimana Solusi Teknologi",
+      years: "2020 — 2022",
+      role: "IT Staff",
+      company: "PT. Aldimana Solusi Teknologi",
       tags: ["backend"],
       points: [
         "Managed a desktop management system covering **100,000+ agents**.",
-        "Automated desktop tasks with **VBScript, Shell Script and VB.NET**.",
+        "Automated desktop tasks with **VBScript, Shell Script, and VB.NET**.",
         "Built and maintained internal websites."
       ],
       stack: "VBScript · Shell · VB.NET"
@@ -76,12 +83,12 @@ export const PROFILE_DATA = {
   cases: [
     {
       id: "his",
+      code: "03.1",
       title: "SIMRS New Version & health bridging",
       kicker: "Lintasarta · 2023 — now",
-      problem: "Hospital operations scaling from an Angular + Laravel platform into a high-traffic, 12+ microservice Go backend bridged to BPJS, E-Klaim, and SATUSEHAT.",
-      stack: "Go · gRPC · REST · API Gateway · Docker · Caching · Message Broker · Angular · Laravel",
-      impact: [{ v: "12+", l: "Go microservices" }, { v: "3", l: "health bridges" }],
-      // verify: diagram and trade-offs are drafted from the stack on the CV.
+      problem: "Hospital and clinic operations across 23+ healthcare clients in Indonesia, scaling from an Angular + Laravel platform into high-traffic API orchestration across a 12+ microservice Go backend bridged to BPJS, E-Klaim, and SATUSEHAT.",
+      stack: "Go · gRPC · REST · API Gateway · High-Traffic API Orchestration · Docker · Caching · Message Broker · Angular · Laravel",
+      defaultOpen: true,
       diagram:
 "  Clients / Angular SPA\n" +
 "        │  HTTPS / REST\n" +
@@ -97,44 +104,44 @@ export const PROFILE_DATA = {
 "   └──▶ Message Broker",
       tradeoffs: [
         "**API Gateway with gRPC internally and REST at the edge.** External clients and the Angular frontend consume REST while 12+ Go microservices communicate over typed, low-latency gRPC. Cost: maintaining proto contracts across services.",
-        "**Caching and message broker for high-traffic orchestration.** Hot reads bypass primary databases and asynchronous domain events decouple service spikes. Cost: eventual consistency, retries, and idempotency.",
+        "**Caching and message broker for high-traffic API orchestration.** Hot reads bypass primary databases and asynchronous domain events decouple service spikes. Cost: eventual consistency, retries, and idempotency.",
         "**Dockerized self-healing & isolated national health bridges.** Orchestrated containers recover automatically under load, while dedicated Go adapters keep BPJS, E-Klaim, and SATUSEHAT contract changes out of core SIMRS services."
-      ],
-      links: []
+      ]
     },
     {
-      id: "ticketing",
-      title: "Ticketing platform for multiple clients",
+      id: "multi-client",
+      code: "03.2",
+      title: "Multi-client web platforms & microservices",
       kicker: "Refactory.id · 2022 — 2023",
-      problem: "A ticketing system and supporting sites delivered across several client projects with different teams and different domains.",
+      problem: "Websites, REST APIs, and domain microservices delivered across multiple client engagements (Lionparcel, Biofarma, TitipAja, Kurirmoo, Hanoman, AINO) with cross-team delivery managed through ticketing systems.",
       stack: "PHP · Go · JavaScript · REST",
-      impact: [{ v: "6+", l: "clients" }, { v: "3", l: "languages" }],
-      // verify: diagram and trade-offs are drafted from the scope on the CV.
+      defaultOpen: false,
       diagram:
-"  Client websites / apps\n" +
-"        │  REST\n" +
+"  Client websites & web apps\n" +
+"  (JavaScript · PHP)\n" +
+"        │  HTTPS / REST\n" +
 "        ▼\n" +
-"  API layer\n" +
+"  Shared API contracts\n" +
+"  (Postman · Swagger)\n" +
 "        │\n" +
-"   ┌────┴────────┐\n" +
-"   ▼             ▼\n" +
-"  PHP services   Go services\n" +
-"  (ticketing)    (microservices)",
+"   ┌────┴────────────┐\n" +
+"   ▼                 ▼\n" +
+"  PHP services      Go microservices\n" +
+"  (web backends)    (concurrent APIs)",
       tradeoffs: [
         "**Microservices per domain.** Teams change one service without touching the rest. Cost: more moving parts per client.",
         "**Mixed PHP and Go.** Go where throughput or concurrency matters, PHP where delivery speed does. Cost: two toolchains to maintain.",
-        "**REST as the contract between teams.** Easy to document and test with Postman and Swagger; chattier than gRPC."
-      ],
-      links: []
+        "**REST contracts & ticketing-driven handoffs.** Endpoints documented in Postman and Swagger with tasks tracked via office ticketing systems kept cross-team client delivery aligned."
+      ]
     },
     {
       id: "desktop",
+      code: "03.3",
       title: "Desktop management at fleet scale",
       kicker: "Aldimana · 2020 — 2022",
       problem: "A desktop management system spanning 100,000+ agents, where repetitive tasks had to run without manual work on each machine.",
       stack: "VBScript · Shell Script · VB.NET",
-      impact: [{ v: "100K+", l: "agents" }, { v: "3", l: "automation stacks" }],
-      // verify: diagram and trade-offs are drafted from the scope on the CV.
+      defaultOpen: false,
       diagram:
 "  Management console\n" +
 "        │  tasks / policy\n" +
@@ -148,18 +155,21 @@ export const PROFILE_DATA = {
         "**Scripts instead of a compiled agent.** Quick to change across Windows and Linux hosts. Cost: harder to unit-test, so rollout discipline carries more weight.",
         "**Automation over per-machine fixes.** One change reaches the whole fleet; a bad change does too.",
         "**Internal websites on the same data.** Support staff read fleet state without touching the console."
-      ],
-      links: []
+      ]
     }
   ],
   stack: [
     { group: "Languages & runtimes",   items: ["Go", "JavaScript", "TypeScript", "PHP", "VBScript", "VB.NET", "Shell", "HTML", "CSS"], primary: ["Go", "JavaScript", "TypeScript"] },
     { group: "Frameworks & libraries", items: ["Angular", "React", "jQuery", "Laravel", "CodeIgniter", "Echo", "Gin"], primary: ["Angular"] },
-    { group: "APIs & architecture",    items: ["REST", "gRPC", "API Gateway", "Microservices", "Message Broker", "Caching", "High-Traffic Orchestration", "Self-Healing", "Agile"], primary: ["gRPC", "Microservices"] },
+    { group: "APIs & architecture",    items: ["REST", "gRPC", "API Gateway", "Microservices", "High-Traffic API Orchestration", "Message Broker", "Caching", "Self-Healing", "Agile"], primary: ["gRPC", "Microservices", "High-Traffic API Orchestration"] },
     { group: "Data & storage",         items: ["PostgreSQL", "MySQL", "SQL Server", "Redis", "Elasticsearch"], primary: [] },
-    { group: "Tooling & platforms",    items: ["Git", "Docker", "Postman", "Swagger", "Linux", "macOS", "Windows"], primary: ["Docker"] }
+    { group: "Tooling & platforms",    items: ["Git", "GitLab", "Docker", "SSH", "VPN", "Postman", "Swagger", "Ticketing System", "Linux", "macOS", "Windows"], primary: ["Docker"] }
   ],
-  education: { years: "2017 — 2021", school: "Bina Insani University", degree: "Bachelor of Informatics Engineering", gpa: "GPA 3.41" },
+  education: {
+    years: "2017 — 2021",
+    school: "Bina Insani University",
+    degree: "Bachelor of Informatics Engineering",
+    gpa: "GPA 3.41"
+  },
   updated: "Nov 2026"
 };
-
